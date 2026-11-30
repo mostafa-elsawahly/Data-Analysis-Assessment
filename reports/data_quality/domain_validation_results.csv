@@ -1,0 +1,2 @@
+issue_id,dataset,columns,category,description,evidence,affected_months,affected_records,affected_pct,severity,confidence,business_impact,recommended_action,requires_confirmation,source_phase,source_analysis
+,Accessions,length_of_service_years,Domain Violation,Negative service years found (min: -10.0),"Range: [-10.0, 125.2], Negatives: 7",All,7,0.00,High,Confirmed,Negative service years are logically invalid,Investigate data entry or calculation errors,True,Phase 4,Numerical profiling

@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-30T05:52:35.024144",
+  "overall_pass": true,
+  "datasets_processed": [
+    "Employment",
+    "Accessions",
+    "Separations"
+  ],
+  "months_processed": 168,
+  "total_pre_rows": 125486447,
+  "total_post_rows": 121316236,
+  "total_rows_removed": 4170211,
+  "removal_pct": 3.32,
+  "per_dataset_summary": {
+    "Accessions": {
+      "pre_total_rows": 1167556,
+      "post_total_rows": 1063537,
+      "rows_removed": 104019,
+      "overall_pass": true
+    },
+    "Employment": {
+      "pre_total_rows": 123078484,
+      "post_total_rows": 119026386,
+      "rows_removed": 4052098,
+      "overall_pass": true
+    },
+    "Separations": {
+      "pre_total_rows": 1240407,
+      "post_total_rows": 1226313,
+      "rows_removed": 14094,
+      "overall_pass": true
+    }
+  },
+  "checks_passed": 4200,
+  "checks_failed": 0
+}

@@ -1,0 +1,15 @@
+{
+  "passed": [
+    "All 210 column entries present (70 per dataset \u00d7 3)",
+    "Employment: 67 columns (expected 67)",
+    "Accessions: 71 columns (expected 71)",
+    "Separations: 72 columns (expected 72)",
+    "Official OPM definitions: 207 columns",
+    "Inferred definitions: 3 columns",
+    "All columns have data_type",
+    "Code/description pairs documented: 210 columns",
+    "Official definitions with source URLs: 207/207"
+  ],
+  "warnings": [],
+  "errors": []
+}

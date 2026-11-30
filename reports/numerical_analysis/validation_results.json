@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "All 9 numerical measures profiled",
+    "All profiling queries succeeded",
+    "All outlier analyses succeeded",
+    "Temporal analysis completed for 9 measure-dataset combinations",
+    "Cross-dataset comparison completed for 3 common measures",
+    "All distribution analyses succeeded (including Employment with sampling)"
+  ],
+  "warnings": [
+    "High outlier rate (>10%): Accessions.length_of_service_years (21.01%) - due to zero-inflation (71.8% zeros) compressing IQR; IQR method may be inappropriate for this distribution"
+  ],
+  "errors": []
+}

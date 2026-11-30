@@ -1,0 +1,211 @@
+dataset,column,data_type,total_records,total_null,total_blank,months_present,max_null_pct,avg_null_pct,min_null_pct,std_null_pct,high_null_months,very_high_null_months,all_null_months,overall_null_pct,overall_blank_pct,missingness_classification
+Accessions,accession_category,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,accession_category_code,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,age_bracket,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,agency,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,agency_code,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,agency_subelement,VARCHAR,1167556,254,0,56,0.14,0.02392857142857143,0.0,0.034094978112143334,0,0,0,0.02,0.0,Structural - Consistently High
+Accessions,agency_subelement_code,VARCHAR,1167556,35,0,56,0.05,0.003928571428571429,0.0,0.012310907422218785,0,0,0,0.0,0.0,None
+Accessions,annualized_adjusted_basic_pay,DOUBLE,1167556,534656,0,56,75.65,46.21303571428571,31.28,8.572070487056495,16,0,0,45.79,0.0,Conditional - Moderate Missingness
+Accessions,appointment_not_to_exceed_date,TIMESTAMP,1167556,872394,0,56,87.56,73.78035714285714,47.44,8.701742555746721,55,0,0,74.72,0.0,Conditional - High Missingness
+Accessions,appointment_type,VARCHAR,1167556,1066,0,56,0.81,0.10339285714285715,0.02,0.12290834405751727,0,0,0,0.09,0.0,Structural - Consistently High
+Accessions,appointment_type_code,VARCHAR,1167556,1066,0,56,0.81,0.10339285714285715,0.02,0.12290834405751727,0,0,0,0.09,0.0,Structural - Consistently High
+Accessions,bargaining_unit,VARCHAR,1167556,531583,0,56,75.27,45.838928571428575,30.1,8.595399547235914,15,0,0,45.53,0.0,Conditional - Moderate Missingness
+Accessions,bargaining_unit_code,VARCHAR,1167556,531591,0,56,75.27,45.839642857142856,30.1,8.59517813328247,15,0,0,45.53,0.0,Conditional - Moderate Missingness
+Accessions,bargaining_unit_status,VARCHAR,1167556,531375,0,56,75.27,45.82196428571429,30.1,8.598865341563249,15,0,0,45.51,0.0,Conditional - Moderate Missingness
+Accessions,cfo_act_agency_indicator,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,consolidated_statistical_area,VARCHAR,1167556,631970,0,56,74.72,52.66196428571429,29.88,8.950474932983953,40,0,0,54.13,0.0,Conditional - High Missingness
+Accessions,consolidated_statistical_area_code,VARCHAR,1167556,685819,0,56,79.4,59.208571428571425,50.88,5.888413717113982,56,0,0,58.74,0.0,Conditional - High Missingness
+Accessions,core_based_statistical_area,VARCHAR,1167556,572605,0,56,75.85,49.34357142857142,40.93,7.083606536111499,18,0,0,49.04,0.0,Conditional - Moderate Missingness
+Accessions,core_based_statistical_area_code,VARCHAR,1167556,572104,0,56,75.85,49.29875,40.93,7.101286199120424,18,0,0,49.0,0.0,Conditional - Moderate Missingness
+Accessions,count,BIGINT,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,data_month,BIGINT,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,data_year,BIGINT,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,department,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,department_code,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,duty_station_city,VARCHAR,1167556,530556,0,56,74.86,45.708035714285714,31.19,8.43574740335714,15,0,0,45.44,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_code,VARCHAR,1167556,526459,0,56,74.77,45.34625,29.82,8.547077876518541,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_country,VARCHAR,1167556,526622,0,56,74.77,45.35857142857143,29.82,8.547045939136765,15,0,0,45.1,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_country_code,VARCHAR,1167556,526622,0,56,74.77,45.35857142857143,29.82,8.547045939136765,15,0,0,45.1,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_county,VARCHAR,1167556,535104,0,56,75.07,46.05357142857143,29.97,8.523825310391919,15,0,0,45.83,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_county_code,VARCHAR,1167556,535111,0,56,75.07,46.05428571428571,29.97,8.523563884825483,15,0,0,45.83,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_state,VARCHAR,1167556,526452,0,56,74.77,45.34571428571429,29.82,8.547295554659454,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_state_abbreviation,VARCHAR,1167556,526459,0,56,74.77,45.34625,29.82,8.547077876518541,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,duty_station_state_country_territory_code,VARCHAR,1167556,526459,0,56,74.77,45.34625,29.82,8.547077876518541,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,education_level,VARCHAR,1167556,1041,0,56,0.47,0.11357142857142857,0.0,0.11614142744443588,0,0,0,0.09,0.0,Structural - Consistently High
+Accessions,education_level_bracket,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,education_level_code,VARCHAR,1167556,17670,0,56,9.49,1.6305357142857144,0.19,1.959616307196021,0,0,0,1.51,0.0,Low - Minor Missingness
+Accessions,flsa_category,VARCHAR,1167556,23,0,56,0.01,0.0016071428571428571,0.0,0.0037059096364814715,0,0,0,0.0,0.0,None
+Accessions,flsa_category_code,VARCHAR,1167556,1375,0,56,0.37,0.10678571428571429,0.0,0.07647000940017164,0,0,0,0.12,0.0,Structural - Consistently High
+Accessions,grade,VARCHAR,1167556,1371,0,56,0.33,0.10982142857142858,0.0,0.06892660316145448,0,0,0,0.12,0.0,Structural - Consistently High
+Accessions,length_of_service_years,DOUBLE,1167556,9016,0,56,11.29,0.8996428571428571,0.0,2.5147152119877507,0,0,0,0.77,0.0,Low - Minor Missingness
+Accessions,locality_pay_area,VARCHAR,1167556,526452,0,56,74.77,45.34571428571429,29.82,8.547295554659454,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,locality_pay_area_code,VARCHAR,1167556,526434,0,56,74.77,45.34446428571429,29.82,8.546145951063735,14,0,0,45.09,0.0,Conditional - Moderate Missingness
+Accessions,nsftp_indicator,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,occupational_category,VARCHAR,1167556,1122,0,56,0.39,0.10660714285714286,0.03,0.058753004896903646,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,occupational_category_code,VARCHAR,1167556,1129,0,56,0.39,0.10714285714285714,0.03,0.05974839018643204,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,occupational_group,VARCHAR,1167556,1121,0,56,0.39,0.10660714285714286,0.03,0.058753004896903646,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,occupational_group_code,VARCHAR,1167556,1121,0,56,0.39,0.10660714285714286,0.03,0.058753004896903646,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,occupational_series,VARCHAR,1167556,1121,0,56,0.39,0.10660714285714286,0.03,0.058753004896903646,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,occupational_series_code,VARCHAR,1167556,1128,0,56,0.39,0.10714285714285714,0.03,0.05974839018643204,0,0,0,0.1,0.0,Structural - Consistently High
+Accessions,pathways_group,VARCHAR,1167556,1124597,0,56,99.9,96.98892857142857,87.79,2.9771466990278586,56,52,0,96.32,0.0,Conditional - High Missingness
+Accessions,pay_basis,VARCHAR,1167556,2445,0,56,1.02,0.17660714285714288,0.0,0.18888454179701983,0,0,0,0.21,0.0,Structural - Consistently High
+Accessions,pay_basis_code,VARCHAR,1167556,2452,0,56,1.02,0.17732142857142857,0.0,0.18866508152547198,0,0,0,0.21,0.0,Structural - Consistently High
+Accessions,pay_plan,VARCHAR,1167556,358,0,56,0.28,0.04017857142857143,0.0,0.0635178162960046,0,0,0,0.03,0.0,Structural - Consistently High
+Accessions,pay_plan_code,VARCHAR,1167556,365,0,56,0.28,0.04071428571428572,0.0,0.06466296236098917,0,0,0,0.03,0.0,Structural - Consistently High
+Accessions,personnel_action_effective_date_yyyymm,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,personnel_office_identifier_code,VARCHAR,1167556,531504,0,56,75.27,45.831964285714285,30.1,8.594001167758156,15,0,0,45.52,0.0,Conditional - Moderate Missingness
+Accessions,position_occupied,VARCHAR,1167556,151,0,56,0.13,0.015892857142857143,0.0,0.023876712558419822,0,0,0,0.01,0.0,Structural - Consistently High
+Accessions,position_occupied_code,VARCHAR,1167556,158,0,56,0.13,0.01660714285714286,0.0,0.02429192052097575,0,0,0,0.01,0.0,Structural - Consistently High
+Accessions,service_computation_date_leave,TIMESTAMP,1167556,252,0,56,0.9,0.0375,0.0,0.12619249365372512,0,0,0,0.02,0.0,Structural - Consistently High
+Accessions,source_file,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,stem_occupation,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,stem_occupation_type,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,step_or_rate_type,VARCHAR,1167556,1588,0,56,0.34,0.12767857142857145,0.02,0.06750060124792347,0,0,0,0.14,0.0,Structural - Consistently High
+Accessions,step_or_rate_type_code,VARCHAR,1167556,1598,0,56,0.34,0.12892857142857145,0.02,0.06805555408310508,0,0,0,0.14,0.0,Structural - Consistently High
+Accessions,supervisory_status,VARCHAR,1167556,20,0,56,0.01,0.0016071428571428571,0.0,0.0037059096364814715,0,0,0,0.0,0.0,None
+Accessions,supervisory_status_code,VARCHAR,1167556,62,0,56,0.13,0.0066071428571428574,0.0,0.0229843255454499,0,0,0,0.01,0.0,Structural - Consistently High
+Accessions,tenure,VARCHAR,1167556,1274,0,56,0.89,0.12232142857142857,0.03,0.12792030290811499,0,0,0,0.11,0.0,Structural - Consistently High
+Accessions,tenure_code,VARCHAR,1167556,1282,0,56,0.89,0.12303571428571429,0.03,0.13010372984461482,0,0,0,0.11,0.0,Structural - Consistently High
+Accessions,veteran_indicator,VARCHAR,1167556,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Accessions,work_schedule,VARCHAR,1167556,14,0,56,0.01,0.0008928571428571429,0.0,0.002877363511831757,0,0,0,0.0,0.0,None
+Accessions,work_schedule_code,VARCHAR,1167556,21,0,56,0.03,0.0014285714285714286,0.0,0.004834937784152282,0,0,0,0.0,0.0,None
+Employment,age_bracket,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,agency,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,agency_code,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,agency_subelement,VARCHAR,123078484,12522,0,56,0.05,0.010714285714285714,0.0,0.013053337136135356,0,0,0,0.01,0.0,Structural - Consistently High
+Employment,agency_subelement_code,VARCHAR,123078484,2599,0,56,0.02,0.002142857142857143,0.0,0.006241877839323591,0,0,0,0.0,0.0,None
+Employment,annualized_adjusted_basic_pay,BIGINT,123078484,57339175,0,56,49.03,46.620178571428575,45.52,0.8582190673321517,0,0,0,46.59,0.0,Structural - Consistently High
+Employment,appointment_type,VARCHAR,123078484,42488,0,56,0.05,0.03517857142857143,0.01,0.010267525404014247,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,appointment_type_code,VARCHAR,123078484,42488,0,56,0.05,0.03517857142857143,0.01,0.010267525404014247,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,bargaining_unit,VARCHAR,123078484,57753097,0,56,48.42,46.95392857142857,45.81,0.7948829040612397,0,0,0,46.92,0.0,Structural - Consistently High
+Employment,bargaining_unit_code,VARCHAR,123078484,57769880,0,56,48.45,46.96767857142857,45.81,0.7992928489868735,0,0,0,46.94,0.0,Structural - Consistently High
+Employment,bargaining_unit_status,VARCHAR,123078484,57706029,0,56,48.27,46.91446428571429,45.81,0.7530855792075597,0,0,0,46.89,0.0,Structural - Consistently High
+Employment,cfo_act_agency_indicator,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,consolidated_statistical_area,VARCHAR,123078484,64450941,0,56,57.19,52.32107142857143,45.49,4.856221381269197,33,0,0,52.37,0.0,Conditional - High Missingness
+Employment,consolidated_statistical_area_code,VARCHAR,123078484,69502593,0,56,57.72,56.49607142857143,55.49,0.6921158036877088,56,0,0,56.47,0.0,Structural - Consistently High
+Employment,core_based_statistical_area,VARCHAR,123078484,59810974,0,56,49.82,48.62214285714286,47.67,0.7067279643430113,0,0,0,48.6,0.0,Structural - Consistently High
+Employment,core_based_statistical_area_code,VARCHAR,123078484,59776968,0,56,49.82,48.59321428571428,47.67,0.6567830889829823,0,0,0,48.57,0.0,Structural - Consistently High
+Employment,count,BIGINT,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,data_month,BIGINT,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,data_year,BIGINT,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,department,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,department_code,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,duty_station_city,VARCHAR,123078484,57255503,0,56,47.84,46.54589285714286,45.57,0.688177505605044,0,0,0,46.52,0.0,Structural - Consistently High
+Employment,duty_station_code,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,duty_station_country,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,duty_station_country_code,VARCHAR,123078484,56960210,0,56,47.62,46.30678571428571,45.3,0.7071559096263561,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,duty_station_county,VARCHAR,123078484,57824195,0,56,48.32,47.00767857142857,46.02,0.6916199457437977,0,0,0,46.98,0.0,Structural - Consistently High
+Employment,duty_station_county_code,VARCHAR,123078484,57824016,0,56,48.32,47.0075,46.02,0.6916784591911856,0,0,0,46.98,0.0,Structural - Consistently High
+Employment,duty_station_state,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,duty_station_state_abbreviation,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,duty_station_state_country_territory_code,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,education_level,VARCHAR,123078484,112706,0,56,0.14,0.09232142857142857,0.08,0.021489199945221665,0,0,0,0.09,0.0,Structural - Consistently High
+Employment,education_level_bracket,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,education_level_code,VARCHAR,123078484,235778,0,56,0.31,0.19232142857142856,0.13,0.048915179701139865,0,0,0,0.19,0.0,Structural - Consistently High
+Employment,flsa_category,VARCHAR,123078484,1181,0,56,0.01,0.00035714285714285714,0.0,0.0018725633517970776,0,0,0,0.0,0.0,None
+Employment,flsa_category_code,VARCHAR,123078484,1181,0,56,0.01,0.00035714285714285714,0.0,0.0018725633517970776,0,0,0,0.0,0.0,None
+Employment,grade,VARCHAR,123078484,145635,0,56,0.24,0.11839285714285715,0.1,0.038789726180302665,0,0,0,0.12,0.0,Structural - Consistently High
+Employment,length_of_service_years,DOUBLE,123078484,2114,0,56,0.03,0.00125,0.0,0.005740604972870495,0,0,0,0.0,0.0,None
+Employment,locality_pay_area,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,locality_pay_area_code,VARCHAR,123078484,56960035,0,56,47.62,46.30642857142857,45.3,0.7067117930539699,0,0,0,46.28,0.0,Structural - Consistently High
+Employment,nsftp_indicator,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,occupational_category,VARCHAR,123078484,80257,0,56,0.11,0.06464285714285714,0.06,0.007854190708679779,0,0,0,0.07,0.0,Structural - Consistently High
+Employment,occupational_category_code,VARCHAR,123078484,80258,0,56,0.11,0.06464285714285714,0.06,0.007854190708679779,0,0,0,0.07,0.0,Structural - Consistently High
+Employment,occupational_group,VARCHAR,123078484,77142,0,56,0.11,0.062142857142857146,0.06,0.007314813292661236,0,0,0,0.06,0.0,Structural - Consistently High
+Employment,occupational_group_code,VARCHAR,123078484,77142,0,56,0.11,0.062142857142857146,0.06,0.007314813292661236,0,0,0,0.06,0.0,Structural - Consistently High
+Employment,occupational_series,VARCHAR,123078484,77142,0,56,0.11,0.062142857142857146,0.06,0.007314813292661236,0,0,0,0.06,0.0,Structural - Consistently High
+Employment,occupational_series_code,VARCHAR,123078484,77142,0,56,0.11,0.062142857142857146,0.06,0.007314813292661236,0,0,0,0.06,0.0,Structural - Consistently High
+Employment,pay_basis,VARCHAR,123078484,210939,0,56,0.47,0.17124999999999999,0.04,0.10646488964570777,0,0,0,0.17,0.0,Structural - Consistently High
+Employment,pay_basis_code,VARCHAR,123078484,210945,0,56,0.47,0.17124999999999999,0.04,0.10646488964570777,0,0,0,0.17,0.0,Structural - Consistently High
+Employment,pay_plan,VARCHAR,123078484,38239,0,56,0.12,0.03125,0.0,0.05031040015380879,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,pay_plan_code,VARCHAR,123078484,38253,0,56,0.12,0.03142857142857143,0.0,0.05061184092244068,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,personnel_office_identifier_code,VARCHAR,123078484,57711794,0,56,48.27,46.919285714285714,45.81,0.7545591299026749,0,0,0,46.89,0.0,Structural - Consistently High
+Employment,position_occupied,VARCHAR,123078484,36612,0,56,0.04,0.030892857142857142,0.01,0.008796029210395446,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,position_occupied_code,VARCHAR,123078484,36675,0,56,0.04,0.030892857142857142,0.01,0.008796029210395446,0,0,0,0.03,0.0,Structural - Consistently High
+Employment,service_computation_date_leave,TIMESTAMP,123078484,4159,0,56,0.03,0.0035714285714285718,0.0,0.008405316808386859,0,0,0,0.0,0.0,None
+Employment,snapshot_yyyymm,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,source_file,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,stem_occupation,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,stem_occupation_type,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,step_or_rate_type,VARCHAR,123078484,147438,0,56,0.25,0.11928571428571429,0.1,0.04058020757405322,0,0,0,0.12,0.0,Structural - Consistently High
+Employment,step_or_rate_type_code,VARCHAR,123078484,296207,0,56,0.56,0.24517857142857144,0.13,0.15181317551431517,0,0,0,0.24,0.0,Structural - Consistently High
+Employment,supervisory_status,VARCHAR,123078484,2483,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,supervisory_status_code,VARCHAR,123078484,2483,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,tenure,VARCHAR,123078484,6821,0,56,0.02,0.004464285714285714,0.0,0.006583627863431821,0,0,0,0.01,0.0,Structural - Consistently High
+Employment,tenure_code,VARCHAR,123078484,7002,0,56,0.02,0.004464285714285714,0.0,0.006583627863431821,0,0,0,0.01,0.0,Structural - Consistently High
+Employment,veteran_indicator,VARCHAR,123078484,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,work_schedule,VARCHAR,123078484,711,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Employment,work_schedule_code,VARCHAR,123078484,759,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,age_bracket,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,agency,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,agency_code,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,agency_subelement,VARCHAR,1240407,256,0,56,0.08,0.015,0.0,0.022563042992710648,0,0,0,0.02,0.0,Structural - Consistently High
+Separations,agency_subelement_code,VARCHAR,1240407,56,0,56,0.17,0.004642857142857143,0.0,0.02342991760465749,0,0,0,0.0,0.0,None
+Separations,annualized_adjusted_basic_pay,BIGINT,1240407,565020,0,56,75.46,45.65107142857143,27.68,7.736908397961135,10,0,0,45.55,0.0,Conditional - Moderate Missingness
+Separations,appointment_not_to_exceed_date,TIMESTAMP,1240407,1015007,0,56,92.46,80.83214285714287,66.86,6.633027476687667,56,2,0,81.83,0.0,Conditional - High Missingness
+Separations,appointment_type,VARCHAR,1240407,402,0,56,0.16,0.034999999999999996,0.01,0.02904541897849579,0,0,0,0.03,0.0,Structural - Consistently High
+Separations,appointment_type_code,VARCHAR,1240407,402,0,56,0.16,0.034999999999999996,0.01,0.02904541897849579,0,0,0,0.03,0.0,Structural - Consistently High
+Separations,bargaining_unit,VARCHAR,1240407,547572,0,56,58.24,44.431607142857146,26.61,6.401448068220958,8,0,0,44.14,0.0,Conditional - Moderate Missingness
+Separations,bargaining_unit_code,VARCHAR,1240407,547592,0,56,58.24,44.434464285714284,26.64,6.395121413203221,8,0,0,44.15,0.0,Conditional - Moderate Missingness
+Separations,bargaining_unit_status,VARCHAR,1240407,546899,0,56,58.23,44.38357142857143,26.46,6.419243067406124,8,0,0,44.09,0.0,Conditional - Moderate Missingness
+Separations,cfo_act_agency_indicator,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,consolidated_statistical_area,VARCHAR,1240407,619238,0,56,68.68,50.60964285714285,25.77,11.070213919964068,30,0,0,49.92,0.0,Variable - Fluctuating
+Separations,consolidated_statistical_area_code,VARCHAR,1240407,697696,0,56,68.68,56.71982142857143,38.45,6.146791177981745,48,0,0,56.25,0.0,Conditional - High Missingness
+Separations,core_based_statistical_area,VARCHAR,1240407,585885,0,56,61.2,47.565535714285716,28.84,6.247377026224065,23,0,0,47.23,0.0,Conditional - Moderate Missingness
+Separations,core_based_statistical_area_code,VARCHAR,1240407,585591,0,56,61.2,47.53732142857143,28.84,6.222713962447705,23,0,0,47.21,0.0,Conditional - Moderate Missingness
+Separations,count,BIGINT,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,data_month,BIGINT,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,data_year,BIGINT,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,department,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,department_code,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,drp_indicator,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,duty_station_city,VARCHAR,1240407,545310,0,56,58.05,44.245178571428575,26.22,6.354609777325273,7,0,0,43.96,0.0,Conditional - Moderate Missingness
+Separations,duty_station_code,VARCHAR,1240407,541008,0,56,57.85,43.90839285714286,25.87,6.4240547311111635,6,0,0,43.62,0.0,Conditional - Moderate Missingness
+Separations,duty_station_country,VARCHAR,1240407,541218,0,56,57.85,43.92125,25.77,6.418787215524584,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,duty_station_country_code,VARCHAR,1240407,541235,0,56,57.85,43.92375,25.9,6.41207853479382,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,duty_station_county,VARCHAR,1240407,549116,0,56,58.24,44.565892857142856,26.62,6.399096463716426,8,0,0,44.27,0.0,Conditional - Moderate Missingness
+Separations,duty_station_county_code,VARCHAR,1240407,549127,0,56,58.24,44.5675,26.74,6.393445862756643,8,0,0,44.27,0.0,Conditional - Moderate Missingness
+Separations,duty_station_state,VARCHAR,1240407,541218,0,56,57.85,43.92125,25.77,6.418787215524584,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,duty_station_state_abbreviation,VARCHAR,1240407,541234,0,56,57.85,43.92357142857143,25.9,6.412123298471827,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,duty_station_state_country_territory_code,VARCHAR,1240407,541008,0,56,57.85,43.90839285714286,25.87,6.4240547311111635,6,0,0,43.62,0.0,Conditional - Moderate Missingness
+Separations,education_level,VARCHAR,1240407,764,0,56,0.53,0.06999999999999999,0.0,0.11117553687749837,0,0,0,0.06,0.0,Structural - Consistently High
+Separations,education_level_bracket,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,education_level_code,VARCHAR,1240407,14300,0,56,5.62,1.2001785714285715,0.26,1.2225584069653108,0,0,0,1.15,0.0,Low - Minor Missingness
+Separations,flsa_category,VARCHAR,1240407,2,0,56,0.01,0.00017857142857142857,0.0,0.001336306209562122,0,0,0,0.0,0.0,None
+Separations,flsa_category_code,VARCHAR,1240407,1109,0,56,0.55,0.09839285714285714,0.01,0.08400815513907045,0,0,0,0.09,0.0,Structural - Consistently High
+Separations,grade,VARCHAR,1240407,17275,0,56,10.23,1.3800000000000001,0.04,2.177894729904422,0,0,0,1.39,0.0,Low - Minor Missingness
+Separations,length_of_service_years,DOUBLE,1240407,372,0,56,0.62,0.04,0.0,0.1142564897699271,0,0,0,0.03,0.0,Structural - Consistently High
+Separations,locality_pay_area,VARCHAR,1240407,541230,0,56,57.85,43.92196428571429,25.77,6.417962412321691,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,locality_pay_area_code,VARCHAR,1240407,541229,0,56,57.85,43.92267857142857,25.9,6.410649234195873,6,0,0,43.63,0.0,Conditional - Moderate Missingness
+Separations,nsftp_indicator,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,occupational_category,VARCHAR,1240407,152097,0,56,86.52,13.57875,0.0,29.493865251946882,9,0,0,12.26,0.0,Variable - Fluctuating
+Separations,occupational_category_code,VARCHAR,1240407,532861,0,56,88.73,39.41589285714286,0.03,41.33634340941442,27,0,0,42.96,0.0,Variable - Fluctuating
+Separations,occupational_group,VARCHAR,1240407,932,0,56,0.2,0.0825,0.02,0.034443629837222975,0,0,0,0.08,0.0,Structural - Consistently High
+Separations,occupational_group_code,VARCHAR,1240407,932,0,56,0.2,0.0825,0.02,0.034443629837222975,0,0,0,0.08,0.0,Structural - Consistently High
+Separations,occupational_series,VARCHAR,1240407,932,0,56,0.2,0.0825,0.02,0.034443629837222975,0,0,0,0.08,0.0,Structural - Consistently High
+Separations,occupational_series_code,VARCHAR,1240407,15851,0,56,10.24,1.2967857142857144,0.03,2.1367291121481213,0,0,0,1.28,0.0,Low - Minor Missingness
+Separations,pathways_group,VARCHAR,1240407,1240407,0,56,100.0,100.0,100.0,0.0,56,56,56,100.0,0.0,Structural - All Null
+Separations,pay_basis,VARCHAR,1240407,38711,0,56,28.98,2.812678571428571,0.05,6.966504664482738,0,0,0,3.12,0.0,Low - Minor Missingness
+Separations,pay_basis_code,VARCHAR,1240407,53609,0,56,30.89,4.023928571428572,0.07,7.523360631712747,0,0,0,4.32,0.0,Low - Minor Missingness
+Separations,pay_plan,VARCHAR,1240407,50,0,56,0.02,0.0033928571428571428,0.0,0.005808077671120302,0,0,0,0.0,0.0,None
+Separations,pay_plan_code,VARCHAR,1240407,14948,0,56,10.14,1.21625,0.0,2.134055944141876,0,0,0,1.21,0.0,Low - Minor Missingness
+Separations,personnel_action_effective_date_yyyymm,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,personnel_office_identifier_code,VARCHAR,1240407,547192,0,56,58.23,44.41303571428572,26.59,6.421648873400565,8,0,0,44.11,0.0,Conditional - Moderate Missingness
+Separations,position_occupied,VARCHAR,1240407,383,0,56,0.16,0.03214285714285715,0.01,0.02527767867034153,0,0,0,0.03,0.0,Structural - Consistently High
+Separations,position_occupied_code,VARCHAR,1240407,399,0,56,0.16,0.03446428571428571,0.01,0.029721106235201876,0,0,0,0.03,0.0,Structural - Consistently High
+Separations,separation_category,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,separation_category_code,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,service_computation_date_leave,TIMESTAMP,1240407,51,0,56,0.14,0.005714285714285714,0.0,0.02034762821623135,0,0,0,0.0,0.0,None
+Separations,source_file,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,stem_occupation,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,stem_occupation_type,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,step_or_rate_type,VARCHAR,1240407,2474,0,56,0.61,0.20714285714285713,0.06,0.133997480108115,0,0,0,0.2,0.0,Structural - Consistently High
+Separations,step_or_rate_type_code,VARCHAR,1240407,17427,0,56,10.7,1.4239285714285714,0.07,2.1955663411615594,0,0,0,1.4,0.0,Low - Minor Missingness
+Separations,supervisory_status,VARCHAR,1240407,5,0,56,0.01,0.00035714285714285714,0.0,0.0018725633517970778,0,0,0,0.0,0.0,None
+Separations,supervisory_status_code,VARCHAR,1240407,115,0,56,0.39,0.010892857142857145,0.0,0.05517828247728318,0,0,0,0.01,0.0,Structural - Consistently High
+Separations,tenure,VARCHAR,1240407,80,0,56,0.04,0.0067857142857142855,0.0,0.008550841076577389,0,0,0,0.01,0.0,Structural - Consistently High
+Separations,tenure_code,VARCHAR,1240407,98,0,56,0.13,0.009107142857142857,0.0,0.018515525251114953,0,0,0,0.01,0.0,Structural - Consistently High
+Separations,veteran_indicator,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,work_schedule,VARCHAR,1240407,0,0,56,0.0,0.0,0.0,0.0,0,0,0,0.0,0.0,None
+Separations,work_schedule_code,VARCHAR,1240407,14792,0,56,9.99,1.2007142857142856,0.0,2.0909683334351508,0,0,0,1.19,0.0,Low - Minor Missingness

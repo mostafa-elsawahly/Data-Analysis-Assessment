@@ -1,0 +1,10 @@
+dataset,column,total_records,mean,std,min,max,zero_count,zero_pct,negative_count,negative_pct,outlier_pct
+Employment,annualized_adjusted_basic_pay,65739309,109261.8399,126604.7044,0.0,327147685.0,11337,0.02,0,0.0,N/A
+Accessions,annualized_adjusted_basic_pay,632900,71333.5101,51712.2701,0.0,435000.0,29159,4.61,0,0.0,N/A
+Separations,annualized_adjusted_basic_pay,675387,93943.9379,58464.6995,0.0,547285.0,335,0.05,0,0.0,N/A
+Employment,length_of_service_years,123076370,12.0988,9.8479,0.0,81.0,794556,0.65,0,0.0,N/A
+Accessions,length_of_service_years,1158540,2.8256,10.0272,-10.0,125.2,831775,71.8,7,0.0,N/A
+Separations,length_of_service_years,1240035,12.3105,15.1182,0.0,1826.7,23790,1.92,0,0.0,N/A
+Employment,count,123078484,1.0,0.0,1.0,1.0,0,0.0,0,0.0,N/A
+Accessions,count,1167556,1.0,0.0,1.0,1.0,0,0.0,0,0.0,N/A
+Separations,count,1240407,1.0,0.0,1.0,1.0,0,0.0,0,0.0,N/A

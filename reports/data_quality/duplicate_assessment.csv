@@ -1,0 +1,4 @@
+dataset,files_checked,total_exact_duplicates,note
+Employment,56,42053334,No person-level identifier available for employee-level deduplication
+Accessions,56,496717,No person-level identifier available for employee-level deduplication
+Separations,56,139423,No person-level identifier available for employee-level deduplication

@@ -1,0 +1,37 @@
+column,datasets,data_types,inconsistency,severity,confidence
+accession_category_code,Accessions,VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+agency_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+agency_subelement_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+annualized_adjusted_basic_pay,"Accessions, Employment, Separations","DOUBLE, BIGINT",Multiple data types across datasets,Medium,Confirmed
+appointment_type_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+bargaining_unit_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+consolidated_statistical_area,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+consolidated_statistical_area_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+core_based_statistical_area_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+department_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_country,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_country_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_county,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_county_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+duty_station_state_country_territory_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+education_level_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+flsa_category_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+grade,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+locality_pay_area,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+locality_pay_area_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+occupational_category_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+occupational_group_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+occupational_series_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+pay_basis,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+pay_basis_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+pay_plan,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+pay_plan_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+personnel_office_identifier_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+position_occupied_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+step_or_rate_type,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+step_or_rate_type_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+supervisory_status_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+tenure_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+work_schedule_code,"Accessions, Employment, Separations",VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential
+separation_category_code,Separations,VARCHAR,Potential numeric column stored as VARCHAR,Low,Potential

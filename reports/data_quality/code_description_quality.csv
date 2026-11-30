@@ -1,0 +1,29 @@
+dataset,column,check_type,result,details,severity,confidence,source_phase,notes
+Accessions,bargaining_unit,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,bargaining_unit_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,bargaining_unit_status,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,consolidated_statistical_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,consolidated_statistical_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,core_based_statistical_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,core_based_statistical_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,duty_station_city,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,duty_station_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,duty_station_county,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,duty_station_county_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,locality_pay_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,locality_pay_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Accessions,pathways_group,Expected Missingness,Documented,Expected per OPM guidance (100% null),N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,bargaining_unit,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,bargaining_unit_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,bargaining_unit_status,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,consolidated_statistical_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,consolidated_statistical_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,core_based_statistical_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,core_based_statistical_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,duty_station_city,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,duty_station_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,duty_station_county,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,duty_station_county_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,locality_pay_area,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,locality_pay_area_code,Expected Missingness,Documented,Expected per OPM guidance,N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement
+Separations,pathways_group,Expected Missingness,Documented,Expected per OPM guidance (100% null),N/A,Confirmed,Phase 3,Not a data quality issue - documented OPM reporting requirement

@@ -1,0 +1,116 @@
+column,dataset,classification,data_type,description,unit,include_in_analysis,reason
+annualized_adjusted_basic_pay,Employment,continuous_measure,DOUBLE/BIGINT,Basic pay annualized and adjusted for locality pay (dollars),USD,True,Actual continuous numerical quantity with business meaning
+annualized_adjusted_basic_pay,Accessions,continuous_measure,DOUBLE/BIGINT,Basic pay annualized and adjusted for locality pay (dollars),USD,True,Actual continuous numerical quantity with business meaning
+annualized_adjusted_basic_pay,Separations,continuous_measure,DOUBLE/BIGINT,Basic pay annualized and adjusted for locality pay (dollars),USD,True,Actual continuous numerical quantity with business meaning
+length_of_service_years,Employment,continuous_measure,DOUBLE/BIGINT,Total creditable federal civilian service in years,years,True,Actual continuous numerical quantity with business meaning
+length_of_service_years,Accessions,continuous_measure,DOUBLE/BIGINT,Total creditable federal civilian service in years,years,True,Actual continuous numerical quantity with business meaning
+length_of_service_years,Separations,continuous_measure,DOUBLE/BIGINT,Total creditable federal civilian service in years,years,True,Actual continuous numerical quantity with business meaning
+count,Employment,discrete_measure,BIGINT,Record count/weight (typically 1 for microdata),count,True,Count/weight field with business meaning
+count,Accessions,discrete_measure,BIGINT,Record count/weight (typically 1 for microdata),count,True,Count/weight field with business meaning
+count,Separations,discrete_measure,BIGINT,Record count/weight (typically 1 for microdata),count,True,Count/weight field with business meaning
+data_year,Employment,temporal_identifier,BIGINT,Calendar year of data snapshot (2022-2026),,False,"Temporal identifier, not a measure"
+data_year,Accessions,temporal_identifier,BIGINT,Calendar year of data snapshot (2022-2026),,False,"Temporal identifier, not a measure"
+data_year,Separations,temporal_identifier,BIGINT,Calendar year of data snapshot (2022-2026),,False,"Temporal identifier, not a measure"
+data_month,Employment,temporal_identifier,BIGINT,Calendar month of data snapshot (1-12),,False,"Temporal identifier, not a measure"
+data_month,Accessions,temporal_identifier,BIGINT,Calendar month of data snapshot (1-12),,False,"Temporal identifier, not a measure"
+data_month,Separations,temporal_identifier,BIGINT,Calendar month of data snapshot (1-12),,False,"Temporal identifier, not a measure"
+appointment_not_to_exceed_date,Accessions,datetime_field,TIMESTAMP,NTE date for temporary/term appointments,,False,"Date/time field, not a numerical measure"
+appointment_not_to_exceed_date,Separations,datetime_field,TIMESTAMP,NTE date for temporary/term appointments,,False,"Date/time field, not a numerical measure"
+service_computation_date_leave,Employment,datetime_field,TIMESTAMP,SCD for leave accrual calculation,,False,"Date/time field, not a numerical measure"
+service_computation_date_leave,Accessions,datetime_field,TIMESTAMP,SCD for leave accrual calculation,,False,"Date/time field, not a numerical measure"
+service_computation_date_leave,Separations,datetime_field,TIMESTAMP,SCD for leave accrual calculation,,False,"Date/time field, not a numerical measure"
+cfo_act_agency_indicator,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+cfo_act_agency_indicator,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+cfo_act_agency_indicator,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_county_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_county_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_county_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+veteran_indicator,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+veteran_indicator,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+veteran_indicator,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+locality_pay_area_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+locality_pay_area_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+locality_pay_area_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+appointment_type_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+appointment_type_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+appointment_type_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+flsa_category_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+flsa_category_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+flsa_category_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+core_based_statistical_area_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+core_based_statistical_area_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+core_based_statistical_area_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_basis_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_basis_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_basis_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+supervisory_status_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+supervisory_status_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+supervisory_status_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pathways_group,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pathways_group,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_series_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_series_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_series_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+drp_indicator,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+separation_category_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_subelement_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_subelement_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_subelement_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+accession_category_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_category_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_category_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_category_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+consolidated_statistical_area_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+consolidated_statistical_area_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+consolidated_statistical_area_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+grade,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+grade,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+grade,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+nsftp_indicator,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+nsftp_indicator,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+nsftp_indicator,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_group_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_group_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+occupational_group_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+agency_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+education_level_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+education_level_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+education_level_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+department_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+department_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+department_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_country_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_country_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_country_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+work_schedule_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+work_schedule_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+work_schedule_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+step_or_rate_type_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+step_or_rate_type_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+step_or_rate_type_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_state_country_territory_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_state_country_territory_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_state_country_territory_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+tenure_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+tenure_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+tenure_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+bargaining_unit_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+bargaining_unit_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+bargaining_unit_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+personnel_office_identifier_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+personnel_office_identifier_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+personnel_office_identifier_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+position_occupied_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+position_occupied_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+position_occupied_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+stem_occupation,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+stem_occupation,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+stem_occupation,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+duty_station_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_plan_code,Accessions,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_plan_code,Employment,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect
+pay_plan_code,Separations,numeric_code,VARCHAR,OPM code/identifier (not a measurable quantity),,False,Categorical code/identifier - treating as measure would be semantically incorrect

@@ -1,0 +1,2 @@
+check,details,severity,confidence,impact,recommendation
+2026 Coverage,Only Jan-Aug 2026 available (8 months vs 12),Medium,Confirmed,Trend analysis for 2026 is incomplete,Document limitation; avoid annual comparisons for 2026

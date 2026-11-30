@@ -1,0 +1,20 @@
+{
+  "passed": [
+    "data_quality_issue_register.csv: 270 rows",
+    "missingness_assessment.csv: 210 rows",
+    "domain_validation_results.csv: 1 rows",
+    "code_description_quality.csv: 28 rows",
+    "schema_quality_assessment.csv: 36 rows",
+    "temporal_quality_assessment.csv: 1 rows",
+    "cross_dataset_quality_assessment.csv: 71 rows",
+    "duplicate_assessment.csv: 3 rows",
+    "numerical_quality_assessment.csv: 9 rows",
+    "data_quality_summary.csv: 1 rows",
+    "DATA_QUALITY_ASSESSMENT.md: Exists",
+    "validation_results.json: Exists",
+    "Issue register: 270 issues",
+    "Quality dimensions: 18 assessments"
+  ],
+  "warnings": [],
+  "errors": []
+}

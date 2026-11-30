@@ -1,0 +1,16 @@
+{
+  "passed": [
+    "Employment: 61 categorical columns profiled",
+    "Accessions: 64 categorical columns profiled",
+    "Separations: 65 categorical columns profiled",
+    "Code/description pairs analyzed: 71",
+    "Temporal analysis completed for 35 column-dataset combinations",
+    "Cross-dataset comparison completed for 60 common columns",
+    "All profiling queries succeeded",
+    "High cardinality columns flagged: 75",
+    "Columns with OPM domain violations: 55",
+    "No corrupted data detected (no columns show column name as category)"
+  ],
+  "warnings": [],
+  "errors": []
+}
