@@ -34,6 +34,7 @@ logs/
 *.log
 
 # Temporary files
+tmp/
 *.tmp
 *.temp
 test_output.csv
@@ -43,6 +44,11 @@ test_output.csv
 *.zip
 *.7z
 # *.txt  # Allow requirements.txt, DATA_SOURCE.md, etc.
+
+# Legacy output directories (from origin/main)
+employment_out/
+existing.txt
+profiles.yml
 
 # Environment files with secrets
 .env
